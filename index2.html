@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Acordes Aleatorios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Generador de Acordes para Práctica</h1>
+    </header>
+    <main>
+        <div id="chord-display">
+            <h2>Presiona el botón para empezar</h2>
+        </div>
+        <button id="generate-button">Generar Nuevo Acorde</button>
+        
+        <section id="input-section">
+            <h3>Acordes Disponibles (Separados por coma)</h3>
+            <textarea id="chord-input" rows="5" cols="40">
+C, D, E, F, G, A, B, 
+Cm, Dm, Em, Fm, Gm, Am, Bm, 
+C#m, D#m, F#m, G#m, A#m, 
+Cdis, Ddis, Edis, Fdis, Gdis, Adis, Bdis, 
+Caug, Daug, Eaug, Faug, Gaug, Aaug, Baug, 
+Db, Eb, Gb, Ab, Bb, 
+Dbaug, Ebaug, Gbaug, Abaug, Bbaug,
+Dbdis, Ebdis, Gbdis, Abdis, Bbdis,
+Db7, Eb7, Gb7, Ab7, Bb7,
+C7, D7, E7, F7, G7, A7, B7,
+Cm7, Dm7, Em7, Fm7, Gm7, Am7, Bm7, 
+C#m7, D#m7, F#m7, G#m7, A#m7, 
+
+            </textarea>
+            <p>Edita la lista de arriba con los acordes que quieres practicar.</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+
